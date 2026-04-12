@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+dd0224d27f009f7612b80df0d381b373 ../assignment-autotest/test/assignment1/Test_hello_Runner.c
